@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "anyrouter": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "AnyRouter",
+      "options": {
+        "baseURL": "https://anyrouter.dev/api/v1",
+        "apiKey": "{env:ANYROUTER_API_KEY}"
+      }
+    }
+  }
+}

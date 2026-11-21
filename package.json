@@ -1,0 +1,10 @@
+{
+  "name": "@anyrouter/opencode-provider",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Official AnyRouter provider config for OpenCode",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT"
+}
