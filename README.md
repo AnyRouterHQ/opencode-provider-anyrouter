@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-Official [AnyRouter](https://anyrouter.dev) provider for
+Official [AnyRouter](https://anyrouter.dev/?utm_source=github&utm_medium=readme&utm_campaign=opencode-provider-anyrouter) provider for
 [OpenCode](https://opencode.ai). One `sk-ar-v1-` key reaches every model in the
 catalog, with routing and failover handled by AnyRouter.
 
